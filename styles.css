@@ -1,10 +1,3 @@
-body{
-    margin: 0;
-    padding: 0;
-
-
-}
-
 :root{
     --blueColor:#1AA3D9;
     --lightyellow:#F2BB16;
@@ -12,6 +5,105 @@ body{
     --vyellow:#F2CC85;
     --ash:#F2F2F2;
     --pcolor:#D9D9D9;
+}
+
+
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: var(--ash);
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 100px repeat(12, 1fr);
+    grid-template-rows: 50px  auto 50px;
+    
+}
+
+nav{
+    background-color: green;
+    grid-column: 2/-1;
+}
+
+aside{
+    background-color: var(--blueColor);
+    grid-row:1/3;
+}
+
+.border-left{
+    border-left: 5px solid var(--deepyellow);
+    border-radius: 10px;
+}
+
+main{
+    background-color: yellow;
+    grid-column: 2/-1;
+
+    display: grid;
+    grid-template-columns: repeat(15, 1fr);
+    grid-template-rows: repeat(8,1fr);
+    gap: 20px;
+    padding: 30px;
+
+    grid-template-areas: 
+    "c1 c1 c1 c1 c1 c2 c2 c2 c2 c2 c3 c3 c3"
+    "c1 c1 c1 c1 c1 c2 c2 c2 c2 c2 c3 c3 c3"
+    "c4 c4 c4 c4 c4 c5 c5 c5 c5 c5 c3 c3 c3"
+    "c4 c4 c4 c4 c4 c5 c5 c5 c5 c5  c8 c8 c8"
+    "c6 c6 c6 c6 c6 c7 c7 c7 c7 c7  c8  c8 c8"
+    "c6 c6 c6 c6 c6 c7 c7 c7 c7 c7  c8  c8 c8";
+}
+
+footer{
+    background-color: violet;
+    grid-column: 1/-1;
+}
+
+.card1{
+    background-color: #1148a8;
+    grid-area: c1;
+  
+}
+
+.card2{
+    background-color: #1148a8;
+    grid-area: c2;
+   
+}
+
+.card3{
+    background-color: #1148a8;
+    grid-area: c3;
+   
+}
+
+.card4{
+    background-color: #1148a8;
+    grid-area: c4;
+   
+}
+
+.card5{
+    background-color: #1148a8;
+    grid-area: c5;
+   
+}
+
+.card6{
+    background-color: #1148a8;
+    grid-area: c6;
+   
+}
+.card7{
+    background-color: #1148a8;
+    grid-area: c7;
+   
+}
+
+.card8{
+    background-color: #1148a8;
+    grid-area: c8;
+   
 }
 
 
