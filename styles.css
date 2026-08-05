@@ -15,20 +15,139 @@ body{
     background-color: var(--ash);
     display: grid;
     height: 100vh;
-    grid-template-columns: 100px repeat(12, 1fr);
-    grid-template-rows: 50px  auto 50px;
+    grid-template-columns: 200px repeat(12, 1fr);
+    grid-template-rows: 150px  auto 50px;
     
 }
 
 nav{
-    background-color: green;
+    background-color: #ffff ;
     grid-column: 2/-1;
+    display: grid;
+    padding: 5px 20px;
+
+
+
+    svg{
+        width: 20px;
+    }
+
+    .cat{
+        width: 30px;
+        height: 30px;
+    background-color: var(--vyellow);
+    border-radius: 50%;
+    }
+
+    .top{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+
+
+        label{
+            cursor: pointer;
+        }
+
+
+
+        input{
+            border-radius: 20px;
+            border: none;
+            width: 40rem;
+            background-color: #9c9c9c37;
+            margin-left: 10px;
+            padding: 5px;
+           
+        }
+
+    .top2{
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        justify-content: space-between;
+    }
+        
+    }
+
+    .down{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+       
+
+
+        .down1{
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .btn{
+            color: white;
+            background-color: var(--blueColor);
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+        }
+        
+    }
 }
 
 aside{
     background-color: var(--blueColor);
-    grid-row:1/3;
+    grid-row:1/-1;
+    padding: 10px;
+    display: grid;
+   
+  
+
+
+    .dash-board{
+        color: white;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        svg{
+            width: 50px;
+            fill: white;
+           
+        }
+         a{
+            text-decoration: none;
+            color: white;
+           
+        }
+
+        
+        
+    }
+
+    .aside-items >*{
+        color: white;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+     
+
+        svg{
+            width: 20px;
+            fill: white;
+        }
+
+        a{
+            text-decoration: none;
+            color: white;
+        }
+    }
 }
+
+
+
+
 
 .border-left{
     border-left: 5px solid var(--deepyellow);
@@ -56,7 +175,7 @@ main{
 
 footer{
     background-color: violet;
-    grid-column: 1/-1;
+    grid-column: 2/-1;
 }
 
 .card1{
