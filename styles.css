@@ -15,9 +15,24 @@ body{
     background-color: var(--ash);
     display: grid;
     height: 100vh;
-    grid-template-columns: 200px repeat(12, 1fr);
-    grid-template-rows: 150px  auto 50px;
+    grid-template-columns: 200px repeat(4, 1fr);
+    grid-template-rows: 140px  1fr;
+    font-family: "Roboto", sans-serif;
     
+}
+
+p{
+     font-family: "Outfit", sans-serif;
+}
+
+.lable1{
+    grid-area: l1;
+    display: flex;
+    align-items: center;
+    gap: 70%;
+    margin-top: -25px;
+    font-weight: bolder;
+    font-size: 1.2rem;
 }
 
 nav{
@@ -25,6 +40,9 @@ nav{
     grid-column: 2/-1;
     display: grid;
     padding: 5px 20px;
+    box-shadow: 2px 5px 20px #9c9c9cfd;
+    top: 0;
+    position: sticky;
 
 
 
@@ -32,12 +50,7 @@ nav{
         width: 20px;
     }
 
-    .cat{
-        width: 30px;
-        height: 30px;
-    background-color: var(--vyellow);
-    border-radius: 50%;
-    }
+
 
     .top{
         display: flex;
@@ -91,6 +104,9 @@ nav{
             border-radius: 20px;
             border: none;
             cursor: pointer;
+             &:hover{
+        scale: 1.08;
+    }
         }
         
     }
@@ -100,9 +116,13 @@ aside{
     background-color: var(--blueColor);
     grid-row:1/-1;
     padding: 10px;
-    display: grid;
+    /* display: grid; */
+
    
-  
+   
+    .middle, .aside-buttom{
+        margin-top: 50px;
+    }
 
 
     .dash-board{
@@ -110,6 +130,10 @@ aside{
         display: flex;
         align-items: center;
         gap: 10px;
+         &:hover{
+        scale: 1.08;
+    }
+        
 
         svg{
             width: 50px;
@@ -131,7 +155,11 @@ aside{
         display: flex;
         align-items: center;
         gap: 15px;
+         &:hover{
+        scale: 1.08;
+    }
      
+       
 
         svg{
             width: 20px;
@@ -145,6 +173,13 @@ aside{
     }
 }
 
+    .cat{
+        width: 30px;
+        height: 30px;
+    background-color: var(--vyellow);
+    border-radius: 50%;
+    }
+
 
 
 
@@ -155,22 +190,23 @@ aside{
 }
 
 main{
-    background-color: yellow;
     grid-column: 2/-1;
 
     display: grid;
     grid-template-columns: repeat(15, 1fr);
-    grid-template-rows: repeat(8,1fr);
+    grid-template-rows: 1fr;
     gap: 20px;
     padding: 30px;
 
     grid-template-areas: 
-    "c1 c1 c1 c1 c1 c2 c2 c2 c2 c2 c3 c3 c3"
-    "c1 c1 c1 c1 c1 c2 c2 c2 c2 c2 c3 c3 c3"
-    "c4 c4 c4 c4 c4 c5 c5 c5 c5 c5 c3 c3 c3"
-    "c4 c4 c4 c4 c4 c5 c5 c5 c5 c5  c8 c8 c8"
-    "c6 c6 c6 c6 c6 c7 c7 c7 c7 c7  c8  c8 c8"
-    "c6 c6 c6 c6 c6 c7 c7 c7 c7 c7  c8  c8 c8";
+    "l1 l1 l1 l1 l1 l1 l1 l1 l1 l1 l1 l1 l1 l1"
+    "c1 c1 c1 c1 c1 c2 c2 c2 c2 c2 c3 c3 c3 c3"
+    "c1 c1 c1 c1 c1 c2 c2 c2 c2 c2 c3 c3 c3 c3"
+    "c4 c4 c4 c4 c4 c5 c5 c5 c5 c5 c3 c3 c3 c3"
+    "c4 c4 c4 c4 c4 c5 c5 c5 c5 c5  c3 c3 c3 c3"
+    "t t t t t t t t t t t t t t"
+    "c6 c6 c6 c6 c6 c7 c7 c7 c7 c7  c8  c8 c8 c8"
+    "c6 c6 c6 c6 c6 c7 c7 c7 c7 c7  c8  c8 c8 c8";
 }
 
 footer{
@@ -178,51 +214,95 @@ footer{
     grid-column: 2/-1;
 }
 
+.cards{
+background-color: white;
+padding: 10px;
+display: flex;
+flex-direction: column;
+box-shadow: 4px 8px 9px #9c9c9cfd;
+ &:hover{
+        scale: 1.08;
+    }
+
+hr{
+    width: 90%;
+}
+
+
+span{
+font-weight: bold;
+}
+
+
+.card-svgs{
+width: 20px;
+cursor: pointer;
+}
+
+.svg-group{
+    display: flex;
+    align-self: end;
+    gap:5px;
+
+}
+}
+
 .card1{
-    background-color: #1148a8;
+   
     grid-area: c1;
+    width: fit-content;
   
 }
 
 .card2{
-    background-color: #1148a8;
     grid-area: c2;
-   
 }
 
 .card3{
-    background-color: #1148a8;
+    padding: 15px;
     grid-area: c3;
+     border-radius: 15px;
    
 }
 
 .card4{
-    background-color: #1148a8;
     grid-area: c4;
    
 }
 
 .card5{
-    background-color: #1148a8;
     grid-area: c5;
    
 }
 
 .card6{
-    background-color: #1148a8;
     grid-area: c6;
    
 }
 .card7{
-    background-color: #1148a8;
+
     grid-area: c7;
    
 }
 
 .card8{
-    background-color: #1148a8;
     grid-area: c8;
+    border-radius: 15px;
    
+
+    .trend{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
 }
 
+.trending{
+grid-area: t;
+font-weight: bolder;
+font-size: larger;
+display: flex;
+margin-left: 80%;
+
+}
 
